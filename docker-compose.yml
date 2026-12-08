@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: formatia-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - formatia_data:/data/db
+volumes:
+  formatia_data:
